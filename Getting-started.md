@@ -4,4 +4,4 @@ Check out the [wiki docs](https://github.com/jairideout/Keemei/wiki). If your is
 
 # Installing
 
-Once an initial release is published, Keemei will be installable as a [Google Sheets add-on](https://developers.google.com/apps-script/add-ons/). Further instructions will be provided at that time.
+Once an initial public release is published, Keemei will be installable as a [Google Sheets add-on](https://developers.google.com/apps-script/add-ons/). Further instructions will be provided at that time.
