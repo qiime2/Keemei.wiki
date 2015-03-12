@@ -8,14 +8,19 @@ Once an initial public release is published, Keemei will be installable as a [Go
 
 # Usage
 
-**Warning:** Keemei shows validation status by modifying cell background colors and notes. If you use Keemei, **you will lose ALL existing cell background colors and notes in the active sheet!**
+## Warning: please read!
 
+Keemei shows validation status by modifying cell background colors and notes. If you use Keemei, **you will lose ALL existing cell background colors and notes in the active sheet.**
+
+## Validating
 Once Keemei is installed to your Google Sheet, you can validate the metadata stored in the active sheet through the following menus:
 
 `Add-ons` -> `Keemei` -> `Validate QIIME mapping file format (versions 0.92 - 1.9.x)`
 
 Valid cells will be colored green, cells with warnings will be colored yellow, and cells with errors will be colored red. Hover your mouse over a cell with a warning or error to see the reason(s) why the cell is invalid.
 
-To clear the validation status:
+## Resetting
+
+To clear the validation status, resetting cell background colors to white and clearing notes, click:
 
 `Add-ons` -> `Keemei` -> `Clear validation status`
