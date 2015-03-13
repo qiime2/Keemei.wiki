@@ -1,1 +1,1 @@
-Welcome to the Keemei wiki! Browse the docs by clicking on the links to the right.
+Welcome to the Keemei wiki! This is a temporary home for Keemei documentation until a website is set up. Browse the docs by clicking on the links to the right.
