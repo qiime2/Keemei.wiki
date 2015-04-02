@@ -1,1 +1,3 @@
 Welcome to the Keemei wiki! This is a temporary home for Keemei documentation until a website is set up. Browse the docs by clicking on the links to the right.
+
+Keemei was developed by Jai Ram Rideout ([@jairideout](https://github.com/jairideout)) in the [Caporaso Lab](http://caporasolab.us). See the full list of Keemei's contributors [here](https://github.com/jairideout/Keemei/graphs/contributors).
